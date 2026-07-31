@@ -1,0 +1,156 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "country": "Estados Unidos",
+    "year": 2010,
+    "director": "Christopher Nolan",
+    "poster": "assets/posters/inception.png",
+    "visible": true
+  },
+  {
+    "id": 2,
+    "title": "El Padrino",
+    "country": "Estados Unidos",
+    "year": 1972,
+    "director": "Francis Ford Coppola",
+    "poster": "assets/posters/godfather.png",
+    "visible": true
+  },
+  {
+    "id": 3,
+    "title": "Parásitos",
+    "country": "Corea del Sur",
+    "year": 2019,
+    "director": "Bong Joon-ho",
+    "poster": "assets/posters/parasite.png",
+    "visible": true
+  },
+  {
+    "id": 4,
+    "title": "El Viaje de Chihiro",
+    "country": "Japón",
+    "year": 2001,
+    "director": "Hayao Miyazaki",
+    "poster": "assets/posters/chihiro.png",
+    "visible": true
+  },
+  {
+    "id": 5,
+    "title": "Amélie",
+    "country": "Francia",
+    "year": 2001,
+    "director": "Jean-Pierre Jeunet",
+    "poster": "assets/posters/amelie.png",
+    "visible": true
+  },
+  {
+    "id": 6,
+    "title": "Interstellar",
+    "country": "Estados Unidos",
+    "year": 2014,
+    "director": "Christopher Nolan",
+    "poster": "assets/posters/interstellar.png",
+    "visible": true
+  },
+  {
+    "id": 7,
+    "title": "El hombre de la cámara",
+    "country": "Unión Soviética",
+    "year": 1929,
+    "director": "Dziga Vertov",
+    "poster": "assets/posters/hombre_camara.png",
+    "visible": true
+  },
+  {
+    "id": 8,
+    "title": "Out of the Past",
+    "country": "Estados Unidos",
+    "year": 1947,
+    "director": "Jacques Tourneur",
+    "poster": "assets/posters/out_of_the_past.png",
+    "visible": true
+  },
+  {
+    "id": 9,
+    "title": "El salario del miedo",
+    "country": "Francia",
+    "year": 1953,
+    "director": "Henri-Georges Clouzot",
+    "poster": "assets/posters/salario_miedo.png",
+    "visible": true
+  },
+  {
+    "id": 10,
+    "title": "Nido de ratas",
+    "country": "Estados Unidos",
+    "year": 1954,
+    "director": "Elia Kazan",
+    "poster": "assets/posters/nido_ratas.png",
+    "visible": true
+  },
+  {
+    "id": 11,
+    "title": "Ascensor para el cadalso",
+    "country": "Francia",
+    "year": 1958,
+    "director": "Louis Malle",
+    "poster": "assets/posters/ascensor_cadalso.png",
+    "visible": true
+  },
+  {
+    "id": 12,
+    "title": "Quiero la cabeza de Alfredo García",
+    "country": "Estados Unidos",
+    "year": 1974,
+    "director": "Sam Peckinpah",
+    "poster": "assets/posters/alfredo_garcia.png",
+    "visible": true
+  },
+  {
+    "id": 13,
+    "title": "Aguirre, la ira de Dios",
+    "country": "Alemania",
+    "year": 1972,
+    "director": "Werner Herzog",
+    "poster": "assets/posters/aguirre.png",
+    "visible": true
+  },
+  {
+    "id": 14,
+    "title": "Spoorloos",
+    "country": "Países Bajos",
+    "year": 1988,
+    "director": "George Sluizer",
+    "poster": "assets/posters/spoorloos.png",
+    "visible": true
+  },
+  {
+    "id": 15,
+    "title": "Un profeta",
+    "country": "Francia",
+    "year": 2009,
+    "director": "Jacques Audiard",
+    "poster": "assets/posters/un_profeta.png",
+    "visible": true
+  },
+  {
+    "id": 16,
+    "title": "El triángulo de la tristeza",
+    "country": "Suecia",
+    "year": 2022,
+    "director": "Ruben Östlund",
+    "poster": "assets/posters/triangulo_tristeza.png",
+    "visible": true
+  },
+  {
+    "id": 17,
+    "title": "Grupo salvaje",
+    "country": "Estados Unidos",
+    "year": 1969,
+    "director": "Sam Peckinpah",
+    "poster": "assets/posters/grupo_salvaje.png",
+    "visible": true
+  }
+
+]
